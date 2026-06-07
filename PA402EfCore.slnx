@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="LinqExample/LinqExample.csproj" />
+  <Project Path="PA402EfCore/PA402EfCore.csproj" />
+</Solution>
